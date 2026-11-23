@@ -34,7 +34,7 @@ document.querySelectorAll('.contact-form').forEach(form=>{
     const data=new FormData(form);
     if(!data.has('consent'))return;
     const message=`Merhaba SS Oto Elektrik, aracım için bilgi almak istiyorum.\nAd soyad: ${String(data.get('name')).trim()}\nTelefon: ${String(data.get('phone')).trim()}\nAraç: ${String(data.get('vehicle')).trim()}\nSorun / hizmet: ${String(data.get('problem')).trim()}`;
-    const url='https://wa.me/905345700733?text='+encodeURIComponent(message);
+    const url='https://wa.me/905493723344?text='+encodeURIComponent(message);
     window.dataLayer.push({event:'lead_form_submit',cta_id:form.id+'-submit',page_path:location.pathname});
     reportContactConversion();
     form.querySelector('.form-status').textContent='WhatsApp açılıyor. Mesajınızı göndermek için WhatsApp içinde Gönder’e dokunun.';
