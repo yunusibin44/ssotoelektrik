@@ -1,19 +1,52 @@
-SS OTO ELEKTRIK - GITHUB PAGES 404 DUZELTME
+SS OTO ELEKTRİK – AKÜ SAYFASI
+7 Aralık 2026
 
-1. Bu ZIP dosyasini bilgisayarinda ac.
-2. GitHub'da yunusibin44/ssotoelektrikk deposunun Code sayfasina gir.
-3. Add file > Upload files secenegini ac.
-4. Bu klasorun kendisini degil, ICINDEKI DOSYA VE KLASORLERIN TAMAMINI
-   depo ana dizinine surukle.
-5. Sayfanin sonunda Commit changes dugmesine bas.
-6. Actions sekmesinde "Deploy static content to Pages" isleminin yesil
-   tamamlanmasini bekle.
-7. https://ssotoelektrik.com adresini Ctrl+F5 ile yenile.
+YENİ SAYFA
+https://ssotoelektrik.com/mersin-aku/
+Bu adres paket yayınlandıktan sonra açılır.
 
-ONEMLI KONTROL:
-GitHub Code sayfasinda index.html, CNAME ve assets klasoru depo ana
-dizininde gorunmelidir. index.html yalnizca dist klasorunde kalirsa ana
-adres 404 verir.
+YÜKLEME
+1. ZIP'i bilgisayarınızda açın.
+2. İçindeki dosya ve klasörleri mevcut sitenizin KÖK dizinine yükleyin.
+   index.html, assets ve mersin-aku aynı düzeyde bulunmalı.
+3. GitHub Pages kullanıyorsanız dosyaları mevcut deponun köküne yükleyip
+   commit edin ve mevcut yayın işleminin tamamlanmasını bekleyin.
+   cPanel kullanıyorsanız sitenin belge köküne (çoğunlukla public_html)
+   yükleyip ZIP'i bu dizinde çıkartın.
+4. Mevcut dosyalarla birleştirin; yeni bir ssotoelektrik alt klasörü açmayın.
+5. Sayfayı Ctrl+F5 ile yenileyin. Menüde Akü Servisi bağlantısını kontrol edin.
 
-DNS veya Custom domain ayarini degistirme. Ekran goruntundeki DNS check
-successful ve Enforce HTTPS ayarlari dogru.
+EKLENENLER
+- Ayrı Mersin Akü sayfası ve SS Oto renklerinde özgün tasarım.
+- Akü takviyesi, yerinde değişim, yeni akü ve şarj sistemi kontrolü.
+- Onayınızla İnci, Mutlu, Bosch ve Yiğit markaları; yeni akülerde 2 yıl garanti.
+- 0549 372 33 44 telefon ve WhatsApp bağlantıları.
+- Mobil sabit arama / WhatsApp çubuğu.
+- Araç, ihtiyaç, marka ve bölgeyle WhatsApp mesaj taslağı hazırlayan fiyat formu.
+- Mevcut sayfaların menülerinde Akü Servisi bağlantısı.
+- Ana sayfada akü hizmetine geçiş alanı; site haritasına yeni URL.
+- Sayfaya özel başlık, açıklama, canonical ve yapılandırılmış veri.
+
+ÖLÇÜM
+- Yeni sayfa mevcut AW-18453476969 Google Ads etiketini kullanır.
+- WhatsApp tıklamaları ve fiyat formu için mevcut sitenin WhatsApp dönüşüm
+  hedefi kullanılmıştır: AW-18453476969/rPArCLS8yvkcEOnspt9E
+- Telefon tıklaması phone_click, yol tarifi directions_click olayı üretir.
+  Telefon olayı WhatsApp dönüşümü olarak sayılmaz. Telefon için ayrı bir
+  Ads dönüşüm hedefi gerekiyorsa o hedef hesapta ayrıca bağlanmalıdır.
+- WhatsApp mesajının açılması bir tıklama sinyalidir; gerçek gönderim veya
+  tamamlanmış satışın doğrulandığı anlamına gelmez.
+- Önizlemede reklam etiketi dışarı veri göndermez.
+- Canlı sayfadaki etiket alımı / hesapta dönüşüm kaydı bu paket hazırlanırken
+  doğrulanmadı; yayın sonrası Tag Assistant ve Ads hesabıyla kontrol edilir.
+
+DOĞRULAMA
+- 13 HTML dosyasında yerel bağlantılar, benzersiz kimlikler ve başlık kontrolü.
+- Site haritası, SVG ve JSON-LD doğrulaması.
+- Masaüstü görünüm, görseller, mobil menü ve soru / cevap açılımı.
+- 320, 375, 390, 430, 768 ve 1024 piksel genişliklerde yatay taşma kontrolü.
+- Form mesajı, boşluk girişi doğrulaması ve tek WhatsApp dönüşüm olayı testi.
+
+Paket mevcut site dosyalarınızı da içerir. Alan adı ve yayın ayarları için
+ayrı bir değişiklik gerekmez. HTML önizlemesi yalnızca tasarımı görmeniz içindir;
+sayfanın canlı sitede yayınlanmış olduğu anlamına gelmez.
